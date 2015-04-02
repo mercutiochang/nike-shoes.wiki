@@ -1,0 +1,7 @@
+<a href="http://www.trendysneaker.com/s/Cheap-Nike-Ctr360.html">NIKE CTR360 Maestri</a> iii is a very popular new products. We have a little bit of espionage about the shoe, now Soccerbible has got the complete picture of this pair of <a href="http://www.trendysneaker.com/p/Black-Nike-Sale-Cheap-C-Luo-War-Boots-9-White-Red-CLN14554.html>Nike CTR360 Maestri Football shoes</a>, we can see the source of inspiration. Also, you can start to imagine what this pair of shoes will bring us.
+
+New <a href="http://www.trendysneaker.com/p/Nike-Black-White-2013-Discount-C-Luo-9-Generation-Online-CLN145">sneakers CTR360 Maestri football boots</a>, Italian master intended to bring us top performance, 360 degrees control of the ball, bring the ball in 100% success rate. In order to achieve the functions above, the shoes creators studied players' movement to rob, control and pass the ball.
+
+In order to improve the receiving of ball, Nike designed a buffer area at the outer side of the shoe like bean, to bring the first time buffer to the ball. This area enlarges the area space by asymmetric shoelace design.
+
+360 degrees ball control is also relevant to the sole design. It has the unique design of shoe nail the ball studs with double density to help stop the ball and control. At the same time, more sharp and hard heel nails, so that the star players can be more stable when doing the movement.
