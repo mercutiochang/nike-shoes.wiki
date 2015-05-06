@@ -1,0 +1,11 @@
+[Nike Mercurial Superfly FG](http://www.mysneakerspace.com/) was inspired from the world's top players Ronaldo and also so called the fastest shoe in the history, it is also a new weapons for Ronaldo to win 2014 World Cup campaign. Nike mercurial superfly shoes achieve a near perfect match with nowadays for speed requirements. [Nike mercurial superfly football boots](http://www.lovenikesneaker.com/c/Nike-Football-Boots.html) can be said to make a qualitative leap in speed.
+
+Has such a high evaluation of Nike mercurial superfly exactly what the characters are?
+Nike Flyknit technology - sock-like fit feeling
+Looks exactly like socks in shoes collar design is refreshing, it subverts the people's consistent awareness. However, nike mercurial superfly difference is not just for its look, disposable blended knitted fabrics made of Flyknit entire upper integration, bringing you the best fit feel, it makes shoes become part of the foot incorporated as one.
+
+Comprehensive technology upgrade - improve the speed controlled by ball players
+ Nike mercurial superfly uppers woven into the Brio cable, it's like "slingshot" principle to give players more forward thrust to enhance the player's ball control. It also adopts a more flexible new whole palm carbon fiber chassis which allows players to get more from the ground of the reaction. Part of the new ball with spikes added to improve the stability, toe adds more grip ability, making the player at the moment to get stronger before stomp grip and drive. These comprehensive upgrade of skills and further enhance the speed-type and players' run speed.
+
+This pair has a subversive appearance, breakthrough materials, functional design of Nike mercurial superfly assassin shoes, absolutely a new weapons of mass destruction like flying on the court to irresistible flair-type players, after the World Cup after, League game coming up, What are you waiting for?
+![[Nike Black White Cheap Sale C Luo War Boots 9 Red](http://image.footwearseller.com/Nike-Black-White-Cheap-Sale-C-Luo-War-Boots-9-Red/image/gu/7y/32oql3.jpg)](http://www.footwearseller.com/product/Nike-Sale-C-Luo-War-Boots-9-White-Red-Black-CLN14554.html)
